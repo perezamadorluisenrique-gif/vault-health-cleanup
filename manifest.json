@@ -1,0 +1,10 @@
+{
+  "id": "vault-health-cleanup",
+  "name": "Vault Health & Cleanup",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Detecta notas huérfanas en tu vault.",
+  "author": "Tu nombre",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
